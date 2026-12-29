@@ -1,146 +1,254 @@
 <h1 align="center">Pranjal Prajapati</h1>
 
 <p align="center">
-  <strong>Data Engineer · Lakehouse Platforms · Reliable Data Systems</strong><br/>
-  I engineer data platforms that are reliable, resilient, and built for scale.
+  <strong>Software Engineering · Artificial Intelligence · Machine Learning</strong>
+</p>
+
+<p align="center">
+  Building intelligent, reliable, and verifiable software systems.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pranjal-prajapati-cs/">LinkedIn</a>
-  ·
-  <a href="mailto:pranjalprajapati580@gmail.com">Email</a>
-  ·
+  &nbsp;·&nbsp;
   <a href="https://leetcode.com/u/PranjalPrajapati/">LeetCode</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:pranjalprajapati580@gmail.com">Email</a>
 </p>
 
 ---
 
 ## About
 
-I build data platforms for the moments when things go wrong: when a source republishes records, a schema drifts unexpectedly, or a pipeline fails midway through a rebuild. Reliable systems earn trust in those situations, so I design for correctness, recovery, and observability from the start.
+I am a computer applications undergraduate working at the intersection
+of software engineering, artificial intelligence, and computational
+problem solving.
 
-That means watermarked incremental ingestion, overlap windows for late corrections, idempotent merges, transactional Silver and Gold layers, reconciliation gates, and run-level lineage. My Chicago pipeline applies these principles to more than 1.57 million records on a daily schedule, while my Databricks lakehouse extends them to multi-entity consolidation using Delta Lake, incremental `MERGE`, and SCD-oriented dimensions.
+My interests lie in designing intelligent systems whose behavior can
+be understood, measured, verified, and improved. I approach AI not
+only as a modeling problem, but as a broader engineering discipline
+involving algorithms, software architecture, data quality, evaluation,
+and system reliability.
 
-What matters most to me is understanding the data itself. Real-world sources contain legitimate duplicates, misleading sentinel values, inconsistent timestamps, and undocumented anomalies. I profile before I clean, investigate root causes, and encode important assumptions as executable checks so that data quality becomes a property of the system rather than a manual process.
+My work spans AI evaluation frameworks, retrieval-augmented generation,
+agent-based incident investigation, machine learning applications,
+and automated data infrastructure processing millions of records.
 
-I’m continuing to deepen my expertise in distributed systems, Apache Spark, cloud data platforms, and system design, with the goal of building data infrastructure that remains reliable in production—not just impressive in a demo.
+I am particularly interested in problems where correctness, reasoning,
+performance, and reliability matter more than superficial functionality.
 
-## Domain Map
-
-```text
-Pranjal Prajapati
-│
-├── Data Engineering
-│   ├── Data Ingestion       incremental loads · watermarks · APIs · batch pipelines · late-arriving data
-│   ├── Data Modeling        Medallion architecture · dimensional modeling · star schemas · SCDs
-│   ├── Reliability          idempotency · deduplication · reconciliation · transactional processing
-│   ├── Data Platforms       Databricks · PySpark · Delta Lake · DuckDB · MotherDuck · AWS S3
-│   └── Data Operations      quality gates · lineage · observability · orchestration · CI/CD
-│
-├── Machine Learning
-│   ├── ML Pipelines         preprocessing · feature engineering · training workflows · reproducible experiments
-│   ├── Model Development    supervised learning · model selection · validation · evaluation
-│   └── Data for ML          dataset construction · leakage prevention · feature quality · experiment-ready data
-│
-├── Applied AI
-│   ├── AI Systems           LLM-enabled workflows · retrieval · structured outputs · evaluation
-│   └── AI Data Layer        dataset quality · provenance · lineage · evaluation datasets · feedback loops
-│
-├── Agentic AI
-│   ├── Agent Systems        tool-using agents · multi-step workflows · MCP integrations · scoped execution
-│   ├── Agent Safety         permission boundaries · branch isolation · controlled tool access
-│   └── Evaluation           benchmarks · adversarial testing · red-teaming · merge and deployment gates
-│
-└── Systems Engineering
-    ├── System Design        distributed systems · service boundaries · fault tolerance · consistency
-    ├── Data Architecture    scalable data platforms · storage/compute design · batch & streaming architecture
-    └── Problem Solving      DSA · complexity analysis · performance · scalability trade-offs
-```
-
-*`hands-on`: shipped and running in my repos · `building` / `deepening`: active work, not yet shipped · `exploring`: next direction.*
+My long-term direction is to build advanced software and AI systems,
+with a strong foundation in computer science, mathematics, and
+systems engineering.
 
 ---
 
-## Selected Work
+## Engineering Domains
 
-### [Chicago Crime Data Pipeline](https://github.com/Pranjal677504/chicago_crimes_data_pipeline)
+### Software Engineering
 
-[![Daily Pipeline](https://github.com/Pranjal677504/chicago_crimes_data_pipeline/actions/workflows/daily_pipeline.yml/badge.svg)](https://github.com/Pranjal677504/chicago_crimes_data_pipeline/actions/workflows/daily_pipeline.yml)
+- Data structures, algorithms, and computational complexity
+- Modular software architecture and API design
+- State management, execution workflows, and failure recovery
+- Automated testing, regression testing, and CI/CD
+- System design, observability, and engineering trade-offs
 
-A production-style analytical pipeline over **1.57M+ records** from the Chicago Data Portal, running daily without intervention.
+### Artificial Intelligence
 
-- **Incremental ingestion:** watermarks plus an overlap window, so late source corrections are picked up
-- **Idempotent merges:** source-ID deduplication makes every re-run safe
-- **Medallion modeling:** Bronze → Silver → Gold in DuckDB / MotherDuck
-- **Transactional rebuilds:** Silver and Gold roll back on failure, so consumers never see half-built tables
-- **Trust layer:** reconciliation between layers and data-quality gates that block bad data from shipping
-- **Observability:** run IDs, batch lineage, row metrics, watermarks, and failure history
-- **Delivery:** daily GitHub Actions orchestration with a gated dashboard deployment
+- Retrieval-augmented generation (RAG)
+- Information retrieval and ranking algorithms
+- LLM evaluation and evidence-grounded generation
+- Tool-using AI agents and structured execution
+- Citation verification, faithfulness, and abstention
+- Benchmark development and experimental evaluation
+- AI reliability and failure analysis
 
-**Stack:** Python · SQL · DuckDB · MotherDuck · GitHub Actions · GitHub Pages
-**Live analytics:** [pranjal677504.github.io/chicago_crimes_data_pipeline](https://pranjal677504.github.io/chicago_crimes_data_pipeline/)
+### Machine Learning
+
+- Supervised learning and statistical modeling
+- Regression, ensemble methods, and model selection
+- Feature engineering and exploratory data analysis
+- Model validation and performance evaluation
+- Reproducible training and experimentation
+- Mathematical foundations of machine learning
+
+### Data and Infrastructure
+
+- Incremental processing and automated data pipelines
+- Analytical databases and dimensional modeling
+- Apache Spark, Delta Lake, and lakehouse architectures
+- Transactional processing and idempotent execution
+- Data quality, lineage, reconciliation, and observability
+- Cloud storage and workflow orchestration
 
 ---
 
-### [FMCG Databricks Lakehouse Pipeline](https://github.com/Pranjal677504/fmcg-databricks-lakehouse-pipeline)
+## Selected Engineering Work
 
-An enterprise-style lakehouse that consolidates parent and subsidiary company data into one governed analytical platform.
+### [InquestBench](https://github.com/Pranjal677504/Inquest)
 
-- Medallion architecture on **Databricks + PySpark + Delta Lake**, with an AWS S3 landing zone
-- Schema standardization, deduplication, master-data conformance, and integrity checks
-- SCD-oriented dimension handling and incremental `MERGE` patterns
-- Star-schema Gold layer for analytics
-- Unity Catalog-oriented namespace and governance design
-- Workflow dependency modeling for orchestrated execution
+**AI Agents · Software Systems · Root-Cause Investigation**
 
-**Stack:** Databricks · Apache Spark / PySpark · Delta Lake · AWS S3 · SQL · Python
+An investigation and evaluation framework for studying how intelligent
+agents diagnose failures across interconnected microservices.
+
+- Simulated distributed-system incidents with operational telemetry
+- Budget-constrained agent execution and structured tool interfaces
+- Evidence-based diagnosis, citation validation, and report grading
+- Durable execution with recovery, resume, and replay
+- Versioned benchmarks and comprehensive automated testing
+
+A verified local snapshot passed 473 Python tests and
+17 Chromium browser workflows.
+
+**Stack:** Python, Flask, SQLite, pytest, GitHub Actions
+
+[Explore Workbench](https://inquestbench.vercel.app)
 
 ---
 
-## Engineering Judgment
+### [RAG Answer Quality Lab](https://github.com/Pranjal677504/rag-lab)
 
-Profiling the initial ~1.55M-row load of the Chicago pipeline surfaced the problems that never appear in tutorials. Here is how I handled them, and why.
+**Applied AI · Information Retrieval · AI Reliability**
 
-| What I found | What I did | Why |
-| --- | --- | --- |
-| `case_number` repeats across records; 40 groups (82 rows, ~0.005%) matched on every business field and differed only by ID | Kept every row | `id` is the true primary key and `case_number` is a legitimate one-to-many grouping key. Nothing in the source marks these as errors, so deduplicating would be a guess |
-| Two rows with zeroed coordinates and an identical out-of-city lat/long | Traced both to a single geocode failure and nulled their coordinates by explicit ID | An ID-scoped fix can't accidentally null legitimate future edge cases, which a boundary rule could |
-| ~22,440 rows (~1.4%) with no geospatial data | Left as `NULL`, neither imputed nor dropped | Missing is a fact about the source. Only provably invalid values, such as sentinel zeros, get corrected |
-| Timestamps landing at exactly midnight | Added a `time_is_estimated` flag | A source artifact is labeled, so downstream analysis can exclude it instead of trusting it |
-| `CRIM SEXUAL ASSAULT` and `CRIMINAL SEXUAL ASSAULT` coexisting | Normalized in Silver | Category drift would otherwise split trends in the Gold marts |
+An experimental framework investigating retrieval effectiveness,
+answer correctness, and evidence grounding in retrieval-augmented
+generation systems.
 
-## Technology
+- BM25, TF-IDF, LSA, and hybrid retrieval experiments
+- Evidence-grounded answer selection and abstention mechanisms
+- Retrieval, correctness, and faithfulness evaluation
+- Reproducible benchmarks and regression testing
+- Systematic failure analysis and documented experimental limitations
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Delta%20Lake-00ADD8?style=flat-square" />
-  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-</p>
+**Stack:** Python, NumPy, scikit-learn, Information Retrieval
 
-## How I Think About Data Systems
+---
 
-- **Correctness before convenience.** Reconcile every layer against the one before it.
-- **Safe to re-run.** If a job can't be replayed, it isn't finished.
-- **Incremental by default.** Full reloads are a fallback, not a design.
-- **Expectations become code.** Quality rules are executable checks, not tribal knowledge.
-- **Observable by design.** Run state, lineage, row counts, and failure context are recorded, not reconstructed after an incident.
-- **Docs ship with the system.** Architecture, data dictionaries, and runbooks live next to the code.
+## Algorithms and Problem Solving
 
-## Currently
+I study data structures and algorithms using C++, with an emphasis
+on understanding the underlying computational problem before
+selecting an implementation.
 
-Deepening **distributed systems, Apache Spark, cloud data platforms, system design, and DSA**, while building data systems reliable enough to operate, not just demonstrate.
+Areas of ongoing practice include:
+
+- Arrays, strings, and hashing
+- Recursion and backtracking
+- Searching and sorting
+- Linked lists, stacks, and queues
+- Trees and graphs
+- Greedy algorithms and dynamic programming
+- Time and space complexity analysis
+
+Beyond implementation, I am interested in the trade-offs between
+alternative algorithms, data representations, memory usage,
+and computational efficiency.
+
+[LeetCode Profile](https://leetcode.com/u/PranjalPrajapati/)
+
+---
+
+## Mathematical Foundations
+
+My approach to machine learning is grounded in mathematics rather
+than treating models as black-box abstractions.
+
+| Domain | Areas of Study |
+| :--- | :--- |
+| Linear Algebra | Vectors, matrices, transformations, eigenvalues |
+| Probability | Distributions, conditional probability, Bayes' theorem |
+| Statistics | Descriptive statistics, inference, estimation |
+| Optimization | Loss functions, gradient-based optimization |
+| Algorithms | Complexity, correctness, computational efficiency |
+
+---
+
+## Technical Stack
+
+### Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+
+### AI and Machine Learning
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+
+### Software Development and Testing
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+### Data and Cloud Infrastructure
+
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD8?style=flat-square)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![AWS S3](https://img.shields.io/badge/AWS_S3-232F3E?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+## Engineering Principles
+
+| Principle | Approach |
+| :--- | :--- |
+| Correctness | Establish explicit invariants and verify system behavior. |
+| Reliability | Design for failure, recovery, and safe execution. |
+| Simplicity | Prefer understandable solutions over unnecessary complexity. |
+| Testability | Convert assumptions and expected behavior into executable tests. |
+| Observability | Make execution state, errors, and system decisions inspectable. |
+| Reproducibility | Preserve configurations, inputs, and experimental results. |
+| Evidence | Support technical claims with measurable results. |
+| Transparency | Document limitations, failure cases, and engineering trade-offs. |
+
+---
+
+## Current Focus
+
+I am continuously developing deeper expertise in:
+
+- Advanced data structures and algorithms
+- Software architecture and distributed systems
+- Deep learning and transformer architectures
+- Large language model engineering
+- AI agent architecture and reasoning systems
+- AI evaluation, alignment, and reliability
+- ML systems design and inference optimization
+- Research-oriented engineering and experimentation
+
+These are active learning and research directions, building on
+the implemented work in my repositories.
+
+---
+
+## Research Interests
+
+- Reliable and verifiable artificial intelligence
+- Agentic reasoning and tool-based problem solving
+- Knowledge retrieval and evidence-grounded generation
+- Automated software failure diagnosis
+- Evaluation methodologies for intelligent systems
+- Efficient and scalable machine learning infrastructure
 
 ---
 
 <p align="center">
-  <em>Interested in reliable pipelines, lakehouse architecture, and engineering problems where correctness matters.</em>
+  <em>
+    Intelligent systems should not only produce answers.
+    Their behavior should be understandable, measurable,
+    and verifiable.
+  </em>
 </p>
